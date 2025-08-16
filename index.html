@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sichere Connections</title>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#A2C2E1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="icons/icon-192x192.png"> <!-- Placeholder icon path -->
+    <link rel="manifest" href="manifest.json"> <!-- Placeholder manifest path -->
+
+    <style>
+        /* Apply the Inter font family to the body */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-[#A2C2E1] text-gray-800 antialiased">
+
+    <!-- Main container for centering content -->
+    <div class="flex flex-col items-center justify-center min-h-screen p-6 text-center">
+        
+        <!-- Connection Icon (SVG) -->
+        <div class="mb-8">
+            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-white/70">
+                <path d="M16.998 8.50005C18.884 8.50005 20.448 10.064 20.448 11.95C20.448 13.836 18.884 15.4 16.998 15.4C15.112 15.4 13.548 13.836 13.548 11.95C13.548 10.064 15.112 8.50005 16.998 8.50005Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M7.00195 8.5C8.88795 8.5 10.452 10.064 10.452 11.95C10.452 13.836 8.88795 15.4 7.00195 15.4C5.11595 15.4 3.55195 13.836 3.55195 11.95C3.55195 10.064 5.11595 8.5 7.00195 8.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10.452 11.95H13.548" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-4">
+            Sichere Connections, echte Menschen.
+        </h1>
+
+        <!-- Descriptive Text -->
+        <p class="max-w-md md:max-w-lg text-slate-800/90 mb-10 leading-relaxed">
+            Genug von Fake-Profilen und Unsicherheit? Wir sagen Schluss damit. Unsere KI-gestützte Verifizierung schafft eine sichere Umgebung, in der du nur authentische und echte Verbindungen findest.
+        </p>
+
+        <!-- Primary Call-to-Action Button -->
+        <a href="#register" class="w-full max-w-xs bg-slate-900 text-white font-bold py-3 px-6 rounded-lg shadow-lg hover:bg-slate-800 transition-colors duration-300 ease-in-out">
+            Jetzt kostenlos starten
+        </a>
+
+    </div>
+
+    <!-- Secondary Login Link -->
+    <div class="absolute bottom-6 left-1/2 -translate-x-1/2">
+        <a href="#login" class="text-slate-800/80 hover:text-slate-900 transition-colors duration-300">
+            Ich habe bereits ein Konto
+        </a>
+    </div>
+
+</body>
+</html>
